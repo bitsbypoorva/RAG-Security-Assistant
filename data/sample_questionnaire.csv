@@ -1,0 +1,9 @@
+Question
+Do you enforce multi-factor authentication for access to production systems?
+Is customer data encrypted at rest and what algorithm is used?
+What is the minimum TLS version supported for data in transit?
+How quickly do you notify customers after a confirmed security breach?
+How often are user access rights reviewed?
+What are your RTO and RPO for critical services?
+Do you perform vendor security assessments?
+Do you have a bug bounty program for researchers?
